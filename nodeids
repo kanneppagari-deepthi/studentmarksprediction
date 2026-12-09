@@ -1,0 +1,6 @@
+[
+  "tests/test_pipeline.py::test_ml_training_evaluation_prediction_and_reports",
+  "tests/test_pipeline.py::test_sample_dataset_generation",
+  "tests/test_pipeline.py::test_sqlite_crud_and_logging",
+  "tests/test_pipeline.py::test_validation_and_preprocessing"
+]
